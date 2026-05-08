@@ -8,3 +8,4 @@ next/.next/
 .DS_Store
 .idea/
 .agents/
+*.tsbuildinfo

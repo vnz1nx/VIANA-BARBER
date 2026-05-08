@@ -6,10 +6,8 @@ import { Whatsapp, Close } from "./icons";
 
 const links: [string, string][] = [
   ["Sobre",     "#sobre"],
-  ["Estilo",    "#estilo"],
   ["Serviços",  "#servicos"],
   ["Planos",    "#planos"],
-  ["Galeria",   "#galeria"],
   ["Contato",   "#contato"],
 ];
 
